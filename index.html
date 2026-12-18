@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Mélia Hugon</title>
+<style>
+:root {
+  --navy: #25394d;
+  --beige: #eee9e1;
+  --cream: #faf9f6;
+  --text: #303943;
+  --muted: #77808a;
+  --white: #ffffff;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(250,249,246,.96);
+  border-bottom: 1px solid #e8e4dc;
+}
+nav {
+  max-width: 1150px;
+  margin: auto;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.logo { font-weight: bold; color: var(--navy); letter-spacing: 2px; }
+nav ul { display: flex; gap: 22px; list-style: none; flex-wrap: wrap; }
+nav a { text-decoration: none; color: var(--text); font-size: 13px; }
+nav a:hover { color: #a17d5b; }
+section { max-width: 1100px; margin: auto; padding: 85px 25px; }
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  gap: 55px;
+}
+.hero-text { flex: 1; }
+.eyebrow {
+  color: #a17d5b;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+h1 { font-size: clamp(42px, 6vw, 72px); color: var(--navy); line-height: 1.12; margin: 20px 0; }
+.hero p { max-width: 560px; color: var(--muted); font-size: 17px; }
+.hero-image {
+  width: 290px;
+  height: 350px;
+  border-radius: 145px 145px 15px 15px;
+  background: var(--beige);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--muted);
+  padding: 25px;
+}
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  background: var(--navy);
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+h2 { color: var(--navy); font-size: 34px; margin: 12px 0 25px; }
+.subtitle { color: var(--muted); max-width: 700px; margin-bottom: 30px; }
+.about { background: var(--beige); max-width: none; }
+.about-inner { max-width: 1050px; margin: auto; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 9px;
+  border: 1px solid #eeeae3;
+}
+.card h3 { color: var(--navy); margin-bottom: 12px; }
+.card p { color: var(--muted); font-size: 14px; }
+.tag {
+  display: inline-block;
+  background: var(--beige);
+  color: var(--navy);
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 5px 3px 0 0;
+}
+.timeline { border-left: 2px solid #cbb79f; padding-left: 25px; }
+.timeline-item { margin-bottom: 30px; }
+.timeline-item h3 { color: var(--navy); }
+.date { color: #a17d5b; font-size: 13px; font-weight: bold; }
+.project-number { color: #a17d5b; font-size: 13px; letter-spacing: 2px; }
+.contact { background: var(--navy); max-width: none; color: white; }
+.contact-inner { max-width: 1050px; margin: auto; }
+.contact h2 { color: white; }
+.contact p { color: #dce2e8; }
+.contact a { color: white; }
+footer { text-align: center; padding: 25px; color: var(--muted); font-size: 12px; }
+@media(max-width:750px) {
+  nav { flex-direction: column; }
+  nav ul { justify-content: center; gap: 12px; }
+  .hero { flex-direction: column; padding-top: 60px; text-align: center; }
+  .hero-image { width: 220px; height: 260px; }
+  section { padding: 60px 20px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+  <div class="logo">MÉLIA HUGON</div>
+  <ul>
+    <li><a href="#accueil">Accueil</a></li>
+    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#parcours">Parcours</a></li>
+    <li><a href="#experiences">Expériences</a></li>
+    <li><a href="#competences">Compétences</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="hero-text">
+    <span class="eyebrow">Portfolio professionnel · 2026–2027</span>
+    <h1>Bonjour,<br>je suis Mélia.</h1>
+    <p>Étudiante en deuxième année de BUT Gestion des Entreprises et des Administrations, parcours Gestion, Entrepreneuriat et Management d'activités à l'IUT de Valence.</p>
+    <a class="btn" href="#apropos">Découvrir mon parcours</a>
+  </div>
+  <div class="hero-image">
+    <p>Emplacement de ma photo</p>
+  </div>
+</section>
+
+<div class="about" id="apropos">
+<div class="about-inner">
+<section style="padding-left:0;padding-right:0">
+  <span class="eyebrow">01 · Présentation</span>
+  <h2>À propos de moi</h2>
+  <p class="subtitle">Je suis une étudiante dynamique et curieuse, qui souhaite développer ses compétences dans le domaine de la gestion et des ressources humaines. Mon parcours universitaire et mes expériences m'ont permis de découvrir différents aspects du monde professionnel.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Mon profil</h3>
+      <p>Étudiante en BUT GEA, parcours GEMA, à l'IUT de Valence.</p>
+    </div>
+    <div class="card">
+      <h3>Mes intérêts</h3>
+      <p>Ressources humaines, gestion administrative, management et travail en équipe.</p>
+    </div>
+    <div class="card">
+      <h3>Mon objectif</h3>
+      <p>Développer mon expérience professionnelle et poursuivre mon parcours dans les ressources humaines.</p>
+    </div>
+  </div>
+</section>
+</div>
+</div>
+
+<section id="parcours">
+  <span class="eyebrow">02 · Formation</span>
+  <h2>Mon parcours</h2>
+  <p class="subtitle">Les étapes de mon parcours scolaire et universitaire.</p>
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="date">2025 – 2027</span>
+      <h3>BUT Gestion des Entreprises et des Administrations</h3>
+      <p>IUT de Valence · Parcours Gestion, Entrepreneuriat et Management d'activités (GEMA).</p>
+    </div>
+    <div class="timeline-item">
+      <span class="date">Avant 2025</span>
+      <h3>Formation précédente</h3>
+      <p>À compléter avec ton baccalauréat et ton établissement.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experiences">
+  <span class="eyebrow">03 · Expériences</span>
+  <h2>Mes expériences professionnelles</h2>
+  <p class="subtitle">Mes expériences m'ont permis de découvrir le fonctionnement des organisations et de développer mes compétences professionnelles.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="date">Janvier 2026</span>
+      <h3>Bonhomme Automobiles</h3>
+      <p>Stage de découverte du monde professionnel et des activités de l'entreprise.</p>
+    </div>
+    <div class="card">
+      <span class="date">Printemps 2027</span>
+      <h3>Imprimerie Despesse</h3>
+      <p>Stage de huit semaines au sein du service ressources humaines.</p>
+      <p style="margin-top:12px">Administration du personnel, dossiers d'embauche, contrats de travail, congés payés, suivi des arrêts de travail et IJSS.</p>
+    </div>
+    <div class="card">
+      <span class="date">Expérience complémentaire</span>
+      <h3>Clinique vétérinaire</h3>
+      <p>À compléter avec les dates et les missions réalisées.</p>
+    </div>
+  </div>
+</section>
+
+<section id="competences">
+  <span class="eyebrow">04 · Savoir-faire</span>
+  <h2>Mes compétences</h2>
+  <p class="subtitle">Des compétences développées au cours de ma formation, de mes projets et de mes expériences.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Gestion administrative</h3>
+      <p>Suivi de dossiers, organisation et traitement d'informations administratives.</p>
+    </div>
+    <div class="card">
+      <h3>Ressources humaines</h3>
+      <p>Découverte de l'administration du personnel et de la gestion des contrats de travail.</p>
+    </div>
+    <div class="card">
+      <h3>Gestion de projet</h3>
+      <p>Organisation, planification, coordination et travail collectif.</p>
+    </div>
+    <div class="card">
+      <h3>Outils numériques</h3>
+      <p>Utilisation des outils bureautiques et de création de supports de communication.</p>
+    </div>
+  </div>
+</section>
+
+<div class="about" id="projets">
+<div class="about-inner">
+<section style="padding-left:0;padding-right:0">
+  <span class="eyebrow">05 · Réalisations</span>
+  <h2>Mes projets universitaires</h2>
+  <p class="subtitle">Quelques projets réalisés dans le cadre de mon BUT GEA.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="project-number">PROJET 01</span>
+      <h3>Maison LMC</h3>
+      <p>Création d'un projet entrepreneurial autour d'un espace dédié au sport, à la danse et au bien-être à Romans-sur-Isère.</p>
+      <span class="tag">Entrepreneuriat</span>
+      <span class="tag">Gestion de projet</span>
+    </div>
+    <div class="card">
+      <span class="project-number">PROJET 02</span>
+      <h3>Tremplin Musical</h3>
+      <p>Participation à l'organisation d'un événement musical et gestion de la relation avec les artistes.</p>
+      <span class="tag">Organisation</span>
+      <span class="tag">Communication</span>
+    </div>
+  </div>
+</section>
+</div>
+</div>
+
+<section id="objectif">
+  <span class="eyebrow">06 · Avenir</span>
+  <h2>Mon projet professionnel</h2>
+  <p class="subtitle">Je souhaite orienter la suite de mon parcours vers les ressources humaines. Mes premières expériences m'ont permis de confirmer mon intérêt pour ce domaine, notamment pour l'administration du personnel et la gestion des contrats de travail.</p>
+  <div class="card">
+    <h3>Mon objectif</h3>
+    <p>Intégrer une troisième année de BUT GEA en alternance à partir de septembre 2027, dans le domaine des ressources humaines, afin de développer mes connaissances et mes compétences sur le terrain.</p>
+  </div>
+</section>
+
+<div class="contact" id="contact">
+<div class="contact-inner">
+<section style="padding-left:0;padding-right:0">
+  <span class="eyebrow" style="color:#d8b995">07 · Contact</span>
+  <h2>Restons en contact.</h2>
+  <p>Vous souhaitez échanger avec moi à propos de mon parcours ou de mon projet professionnel ?</p>
+  <p style="margin-top:20px">Email : <a href="mailto:tonadresse@email.com">À compléter</a></p>
+  <p>LinkedIn : <a href="#">Ajouter mon profil LinkedIn</a></p>
+</section>
+</div>
+</div>
+</main>
+
+<footer>
+  © 2026 · Mélia Hugon · Portfolio professionnel
+</footer>
+</body>
+</html>
